@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+<div class="app">
+  <h1>Catch The Bus</h1>
+  <select id="bus">
+    <option value="Route 14 - Lakeshore West">Route 14 - Lakeshore West</option>
+    <option value="Route 5 - Dundas">Route 5 - Dundas</option>
+    <option value="Route 13 - Westoak Trails">Route 13 - Westoak Trails</option>
+  </select>
+  <select id="stop">
+    <option value="iroquois">Stop: Iroquois Ridge High School</option>
+    <option value="go">Stop: Oakville GO Station</option>
+    <option value="place">Stop: Oakville Place Terminal</option>
+    <option value="sheridan">Stop: Sheridan College (Trafalgar)</option>
+  </select>
+  <select id="start">
+    <option value="gps">📍Use my real GPS location</option>
+    <option value="house">My House</option>
+    <option value="school">Iroquois Ridge High School</option>
+    <option value="mall">Oakville Place</option>
+  </select>
+  <button id="saveHouseBtn" type="button">🏠 Save Current GPS as My House</button>
+      <label>
+      <input type="checkbox" id="noTicket"> Need to buy ticket
+    </label>
+    <div id="output"></div>
+      <p style="text-align:center; color:#86efac; font-size:0.85rem; margin-top:14px;">
+      🌱 Catching this bus instead of driving saves ~1.8 kg of CO₂ in Oakville.
+    </p>
+  </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
